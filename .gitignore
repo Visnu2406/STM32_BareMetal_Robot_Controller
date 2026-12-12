@@ -1,0 +1,24 @@
+﻿# Eclipse / STM32CubeIDE project metadata
+.metadata/
+.settings/
+.cproject
+.project
+
+# Build output
+Debug/
+Release/
+build/
+
+# Compiled/linked binaries
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# OS junk
+Thumbs.db
+.DS_Store
